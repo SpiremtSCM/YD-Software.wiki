@@ -1,13 +1,12 @@
 ## Hardware and Software
-### 1. Wireless Water Meter
+1. Wireless Water Meter
 <img src="https://github.com/SpiremtSCM/YD-Software/raw/main/images/Wireless%20Water%20Meter.JPG" width="500">
 
-### 2. IR (Infrared) Tool with USB Cable
+2. IR (Infrared) Tool with USB Cable
 <img src="https://github.com/SpiremtSCM/YD-Software/raw/main/images/IR%20Tool%20with%20USB%20Cable.JPG" width="500">
 
-### 3. Computer
-### 4. YD Software
-[Download YD Software](https://github.com/SpiremtSCM/YD-Software/raw/main/YDJavaVer_English.zip)
+3. Computer
+4. [Download YD Software](https://github.com/SpiremtSCM/YD-Software/raw/main/YDJavaVer_English.zip)
 
 ## Activate Wireless Function
 ### 1. Set Up
